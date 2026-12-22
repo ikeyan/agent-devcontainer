@@ -7,6 +7,6 @@
     "@devcontainers/cli": "0.92.0",
     "@types/node": "24.19.2",
     "knip": "6.57.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
