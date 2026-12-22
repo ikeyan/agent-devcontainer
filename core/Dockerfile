@@ -6,7 +6,7 @@
 
 FROM ghcr.io/astral-sh/uv:0.13.5@sha256:32a7bb39b496babbd997b0a39a4d66c126bdaf5661b302bf6f06abda8deca6ff AS uv
 
-FROM node:24.24.0-trixie@sha256:a9ccfa0a937cdfbe4d6ffe4ed62802b88bdb2fcaf3d4ab7ac300e6d3f006c70d AS base
+FROM node:24.24.0-trixie@sha256:d1ad65ef0c4244223de9fb5fb5752cf756231585484fd1de67e1d66e156ca4c5 AS base
 
 # sha256 検証の `… | sha256sum -c -` を pipefail 下で走らせる (左辺の失敗も拾う。hadolint DL4006)。
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
